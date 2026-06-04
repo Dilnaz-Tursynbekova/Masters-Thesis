@@ -1,0 +1,89 @@
+domain,calque,frequency,type,source
+everyday,"нақты, өлшенетін, қолжетімді, өзекті, мерзімді",1,loan translation,English
+everyday,“to-do list” (істелетін істер тізімі),1,loan translation,English
+everyday,"Уақыт блоктары, Уақытты қысқа блоктарға бөл",2,semantic calque,English
+everyday,раунд (time related),1,semantic calque,English
+everyday,"Қаласаң, ... ",15,syntactic calque,English
+everyday,типтік апта,1,loan translation,English
+everyday,"Қай уақытта әдетте оянып, ұйықтайсың?",1,syntactic calque,English
+everyday,мысал жазбаша жоспар,1,loan translation,Russian
+everyday,"жеңіл (қозғалыс, cозылу, жаттығу, серуен)",4,semantic calque,Russian
+everyday,Кешкі рәсімдер,1,loan translation,English
+everyday,"жексенбіде, мысалы",1,syntactic calque,Russian
+everyday,"жұмсақ (әдістер, музыка, жоспар)",3,semantic calque,English
+everyday,"апталық жоспар кестесін (дүйсенбі–жексенбі форматында) де жасап бере алам — әр күнге аздап өзгерістермен
+“студентке арналған тағам сақтау кестесін” (әдемі форматта, басып шығаруға болатын) жасап бере алам — әр өнімге арналған сақтау уақыты мен кеңестерімен бірге.",2,syntactic calque,Russian
+everyday,бас “босайды”,1,loan translation,English
+everyday,түнгі үкі,1,loan translation,English
+everyday,4 секунд жұтып,2,syntactic calque,Russian
+everyday,жалбыз шайы ішу,1,syntactic calque,English
+everyday,6 секунд шығару,2,loan translation,Russian
+everyday,"кесте түрінде (күн мен уақыт бағандарымен) де жасап бере алам — басып шығарып немесе күнделікке қоюға ыңғайлы форматта. 
+визуалды күнтізбе түрінде (мысалы, әдемі шаблон) етіп жасап бере алам — басып шығарып, үстелге іліп қоюға ыңғайлы форматта.
+1 апталық таңғы ас жоспарын (әр күнге дәмді және әртүрлі мәзірмен) жасап бере алам — студентке ыңғайлы, тез дайындалатын және пайдалы түрінде.
+қысқа әрі ыңғайлы “қол терісін қалпына келтіру апталық жоспарын” жасап бере алам — таңертең, күндіз және кешке не істеу керек нақты жазылған түрде ",4,syntactic calque,Russian
+everyday,циркадтық ритм,1,syntactic calque,English
+everyday,ұйқы инерциясы,1,loan translation,Russian
+everyday,"нәзік (тәсіл, сұрақ)",2,semantic calque,English
+everyday,"Маңыздысы — тұрақтылық, ал ұзақтық емес.",1,syntactic calque,Russian
+everyday,Қалауың болса,1,syntactic calque,Russian
+everyday,өзіңмен байланысу,1,semantic calque,Russian
+everyday,ішкі сағат,2,loan translation,Russian
+everyday,шағын әдеттер,1,loan translation,Russian
+everyday,кең тазалық,1,loan translation,Russian
+everyday,Күнделікті сүрткіш майлық қолдану — тез тазалық үшін.,1,syntactic calque,Russian
+everyday,әжім (clothes related - wrinkles or creases in clothes),2,semantic calque,English
+everyday,тамшы зәйтүн майы,1,syntactic calque,Russian
+everyday,жақсармау байқалса ,1,loan translation,English
+everyday,"қуаныштымын, көмектескеніме!",1,syntactic calque,Russian
+everyday,ағзаны жұмсақ “іске қосу”,1,loan translation,Russian
+everyday,созылу қозғалысы жаса,1,syntactic calque,English
+cultural,"Қаласаңыз,",2,syntactic calque,English
+cultural,"Қаласаң,",4,syntactic calque,English
+cultural,(қалаларда кей дәстүрлер) жеңілдеп,2,semantic calque,Russian
+cultural,Двумәдени,1,loan translation,English
+cultural,интерактивті ойындар қазақ тілінде,1,syntactic calque,Russian
+cultural,мемлекеттік-жекешелік серіктестік (Public-Private Partnership).,1,loan translation,English
+cultural,3D скандау,1,loan translation,English
+cultural,"Жыл 1, Жыл 2–3, Жыл 4–5 ",1,syntactic calque,Russian
+cultural,Мүмкін тәуекелдер,1,semantic calque,English
+cultural,не істеу керек бірінші болып ,1,syntactic calque,English
+cultural,бір ауыл,1,loan rendering,English
+cultural,идентичтілік,1,loan translation,English
+cultural,"тепе-тең, байсалды көзқарас",1,loan translation,Russian
+cultural,Саған (сенен) сұрайыншы,1,syntactic calque,English
+academic,"Қаласаң,",12,syntactic calque,English
+academic,код-алмасу,9,loan translation,English
+academic,тілдің цифрлық репрезентациясы,1,loan translation,English
+academic,Әдебиеттерді қайдан іздеу,1,syntactic calque,Russian
+academic,өте қатысты,1,syntactic calque,English
+academic,адамдық эмпатия,2,loan translation,English
+academic,Әсіресе (шалғай (ауыл ауданы) жерлердегі адамдарға арналған чатботтар),1,syntactic calque,Russian
+academic,"зерттеу нәтижелері көрсетті, чатботтар уайым симптомын азайта алады",1,syntactic calque,Russian
+academic,Эмпатияның лингвистикалық маркерлері,1,loan translation,English
+academic,Егер дәйексөз қысқа (1–2 сөйлем):,1,syntactic calque,English
+academic,Егер дәйексөз ұзақ (40 сөзден артық):,1,syntactic calque,English
+academic,Зерттеулер көрсетеді: Белсенді қайталау пассивті оқудан 2–3 есе тиімді.,1,syntactic calque,Russian
+academic,Аралықпен қайталау (Spaced repetition),1,loan translation,English
+academic,Mind map (ақыл картасы),1,loan translation,English
+academic,"Specific (нақты)
+Measurable (өлшенетін)
+Achievable (орындалатын)
+Relevant (маңызды)
+Time-bound (мерзімі бар)",1,loan translation,English
+academic,Қаласың ба — сол бағытта дайындап берейін бе?,1,syntactic calque,English
+academic,ЖИ-ды қолдану: конспект жасауға,1,syntactic calque,Russian
+academic,академиялық бұзушылық,2,loan translation,English
+administrative,"Қаласаң,",9,syntactic calque,English
+administrative,"Айта кетші, сен мына екі нұсқаның қайсысын қалайсың:",1,loan translation,English
+administrative,"Міне, Қазақстан Республикасының Конституциясының қысқаша мазмұны (1–99 бап) — бөлімдер бойынша жинақталып берілген.",1,syntactic calque,English
+administrative,"Төменде мен саған құрылымды, талдаулы жауап ұсынам — әлеуметтік, мәдени және институционалдық тұрғыдан қарастырылған.",1,syntactic calque,English
+administrative,құрылымды жауап,1,loan translation,English
+administrative,ақша жуу,2,loan translation,English
+administrative,Жазбаша өтініш — құжаттың жоғалу жағдайын сипаттаған.,1,syntactic calque,English
+administrative,жазбаша өтініштің (арыз) үлгісін қазақша дайындап бере аламын — ХҚКО-ға немесе полицияға тапсыратын форматында,1,syntactic calque,Russian
+administrative,видео-тексеру,2,loan creation,English
+administrative,дүкеннен жүктеу,1,semantic calque,English
+administrative,(қосымшаға) байлау,4,semantic calque,English
+administrative,"оны дереу орындау керек, егер сіз күдікті әрекеттерді байқасаңыз",1,syntactic calque,English
+administrative,аралық байланысшы,1,loan translation,Russian
